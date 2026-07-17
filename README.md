@@ -1,4 +1,4 @@
-# 90 Years of the World Cup: A Data Story (1930–2022)
+# 92 Years of the World Cup: A Data Story (1930–2022)
 
 An end-to-end data analytics project covering 92 years of FIFA World Cup history — built with PostgreSQL for data engineering and Power BI for visualization.
 
