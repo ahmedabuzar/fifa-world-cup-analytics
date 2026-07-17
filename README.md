@@ -64,4 +64,4 @@ Real-world sports data is messier than it looks. This project involved diagnosin
 
 ## Author
 
-Built by Abuzar Ahmed as a portfolio project demonstrating end-to-end SQL data engineering and Power BI dashboard development.
+Built by Ahmed Abuzar as a portfolio project demonstrating end-to-end SQL data engineering and Power BI dashboard development.
