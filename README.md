@@ -1,4 +1,4 @@
-# 92 Years of the FIFA World Cup: A Data Story (1930–2022)
+# 92 Years of the World Cup: A Data Story (1930–2022)
 
 An end-to-end data analytics project covering 92 years of FIFA World Cup history — built with PostgreSQL for data engineering and Power BI for visualization.
 
@@ -56,11 +56,12 @@ Real-world sports data is messier than it looks. This project involved diagnosin
 
 ## Setup / How to Run
 
-1. Import `matches_raw.csv` into a PostgreSQL database
-2. Run the SQL scripts in `/sql` in order (staging table → cleansed views → goal event parsing → era/stage enrichment)
-3. Open `world_cup_analysis.pbix` in Power BI Desktop
-4. Update the PostgreSQL connection string in Power BI's data source settings to point to your local database
-5. Refresh the data model
+1. The original, unprocessed source file is available in `/raw-data` for reference — this shows the dataset in its messy, pre-cleaning state (inconsistent delimiters, encoding issues) before any SQL transformation was applied.
+2. Import `matches_raw.csv` into a PostgreSQL database
+3. Run the SQL scripts in `/sql` in order (staging table → cleansed views → goal event parsing → era/stage enrichment)
+4. Open `world_cup_analysis.pbix` in Power BI Desktop
+5. Update the PostgreSQL connection string in Power BI's data source settings to point to your local database
+6. Refresh the data model
 
 ## Author
 
